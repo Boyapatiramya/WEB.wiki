@@ -25,9 +25,9 @@ Deleted the completed items and can see the counter automatically set to the cur
 <h4>2.Calculator: </h4></br>
 
 <br>
-<p> Here I am Building  a simple app to perform the basic arthematic operations using the Angular elements.
+<p> Here I am Building  a simple app to perform the basic arithmetic operations using the Angular elements.
 </p>
-<br>Below are the snippets of the source code and screenshot of outputs:<br><br>
+<br>Below are the screenshots of output:<br><br>
 <img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/images1/cal1.png"/>
 <br><br>
 <img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/images1/cal2.png"/><br>
