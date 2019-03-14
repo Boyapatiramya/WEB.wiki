@@ -1,9 +1,9 @@
 <h1 align="center">ICP 4</h1>
 <b><h4>Video Link for ICP 4-Task-1:</h4></b>
-<a href="https://www.youtube.com/watch?v=0cWqid1XRpo&feature=youtu.be">Click Here</a>
+<a href="https://youtu.be/0cWqid1XRpo">Click Here</a>
 <br>
 <b><h4>Video Link for ICP 4-Task2:</h4></b>
-<a href="">Click Here</a>
+<a href="https://www.youtube.com/watch?v=0cWqid1XRpo&feature=youtu.be">Click Here</a>
 <b><h4>InClass Programming</h4></b>
 <h4>1.	Todolist:</h4>
 Create an app to perform the basic To do list operations using Angular elements.
